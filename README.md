@@ -75,11 +75,11 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Night Shift with Najay Green](https://www.youtube.com/watch?v=0XY8rBEk9dE)
+- [Introduction to Midnight Blockchain &amp; Zero-Knowledge Proofs | Yaad Labs, Blockchain Privacy](https://www.youtube.com/watch?v=GJLfY0WvkLc)
+- [Why was Night Shift built for Music Producers! #Shorts](https://www.youtube.com/shorts/W4U_WQkw5rs)
+- [Meet Night Shift: A Jamaican-Built Platform Changing How Producers Share Music](https://www.youtube.com/watch?v=0XY8rBEk9dE)
 - [Meet Cite: The Jamaican-Built App Making Maps Smarter with Real-Time Community Updates](https://www.youtube.com/shorts/b3FhBhrMn3o)
 - [BLACK FRIDAY REFERRAL CHALLENGE - Caribbean Tech Expo 2K27 🌴](https://www.youtube.com/shorts/TFdgVg01JzQ)
-- [Meet Tutor: An AI App That Teaches Students Instead of Doing Their Homework](https://www.youtube.com/watch?v=GVtaqLWeCtM)
-- [Jamaican Developer Builds a Waze-Like Mapping App for Communities | Cite Demo](https://www.youtube.com/watch?v=bi_TgbRV90c)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...][youtube]
