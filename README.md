@@ -104,7 +104,7 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Fix CVE-2026-109618  and CVE-2026-109619](https://github.com/JamDevCo/Laravel-Sail-Docker-Image/releases/tag/1.1.1) in [JamDevCo/Laravel-Sail-Docker-Image](https://github.com/JamDevCo/Laravel-Sail-Docker-Image)
+1. 🚀 Published release [Dimepay V2 Api](https://github.com/osoobe/dimepay-laravel-sdk/releases/tag/v2.0.0) in [osoobe/dimepay-laravel-sdk](https://github.com/osoobe/dimepay-laravel-sdk)
 2. 🎉 Merged PR [#5](https://github.com/JamDevCo/Laravel-Sail-Docker-Image/pull/5) in [JamDevCo/Laravel-Sail-Docker-Image](https://github.com/JamDevCo/Laravel-Sail-Docker-Image)
 3. 💪 Opened PR [#5](https://github.com/JamDevCo/Laravel-Sail-Docker-Image/pull/5) in [JamDevCo/Laravel-Sail-Docker-Image](https://github.com/JamDevCo/Laravel-Sail-Docker-Image)
 4. ❌ Closed PR [#2](https://github.com/JamDevCo/Laravel-Sail-Docker-Image/pull/2) in [JamDevCo/Laravel-Sail-Docker-Image](https://github.com/JamDevCo/Laravel-Sail-Docker-Image)
